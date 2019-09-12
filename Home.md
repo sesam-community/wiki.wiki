@@ -8,21 +8,6 @@ We're looking for more editors! Please contact one of the [current editors](http
 - [Learn to use Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started)
 - [Learn to use Sesam's GDPR Platform](https://github.com/sesam-community/wiki/wiki/GDPR-Platform)
 
-## Best practices
-- [[TDD]]
-- [[Circuit Breakers]]
-- [Continuous Integration](https://github.com/sesam-community/wiki/wiki/Continuous-Intergration)
-
-## Patterns
-- [[Globals]]
-- [[Raw Input]]
-- [[Unmodified Dataset as Output]]
-- [[Naming Conventions]]
-
 ## Integrations
-- [[Sesam Connectors]]
-
-- [[BankID]]
-- [[Google Firebase]]
 - [[Power BI]]
 - [[Azure Machine Learning Studio]]
